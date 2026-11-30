@@ -1,0 +1,914 @@
+[
+ {
+  "n": 1,
+  "name": "Al-Faatiha",
+  "ar": "سُوْرَةُ الْفَاتِحَةِ",
+  "en": "The Opening",
+  "rev": "Mecca",
+  "verses": 7
+ },
+ {
+  "n": 2,
+  "name": "Al-Baqara",
+  "ar": "سُوْرَةُ البَقَرَةِ",
+  "en": "The Cow",
+  "rev": "Madina",
+  "verses": 286
+ },
+ {
+  "n": 3,
+  "name": "Aal-i-Imraan",
+  "ar": "سُوْرَةُ اٰلِ عِمْرٰنَ",
+  "en": "The Family of Imraan",
+  "rev": "Madina",
+  "verses": 200
+ },
+ {
+  "n": 4,
+  "name": "An-Nisaa",
+  "ar": "سُوْرَةُ النِّسَآءِ",
+  "en": "The Women",
+  "rev": "Madina",
+  "verses": 176
+ },
+ {
+  "n": 5,
+  "name": "Al-Maaida",
+  "ar": "سُوْرَةُ المَآئِدَةِ",
+  "en": "The Table",
+  "rev": "Madina",
+  "verses": 120
+ },
+ {
+  "n": 6,
+  "name": "Al-An'aam",
+  "ar": "سُوْرَةُ الْاَنْعَامِ",
+  "en": "The Cattle",
+  "rev": "Mecca",
+  "verses": 165
+ },
+ {
+  "n": 7,
+  "name": "Al-A'raaf",
+  "ar": "سُوْرَةُ الْاَعْرَافِ",
+  "en": "The Heights",
+  "rev": "Mecca",
+  "verses": 206
+ },
+ {
+  "n": 8,
+  "name": "Al-Anfaal",
+  "ar": "سُوْرَةُ الْاَنْفَالِ",
+  "en": "The Spoils of War",
+  "rev": "Madina",
+  "verses": 75
+ },
+ {
+  "n": 9,
+  "name": "At-Tawba",
+  "ar": "سُوْرَةُ التَّوْبَةِ",
+  "en": "The Repentance",
+  "rev": "Madina",
+  "verses": 129
+ },
+ {
+  "n": 10,
+  "name": "Yunus",
+  "ar": "سُوْرَةُ يُوْنُسَ",
+  "en": "Jonas",
+  "rev": "Mecca",
+  "verses": 109
+ },
+ {
+  "n": 11,
+  "name": "Hud",
+  "ar": "سُوْرَةُ هُوْدٍ",
+  "en": "Hud",
+  "rev": "Mecca",
+  "verses": 123
+ },
+ {
+  "n": 12,
+  "name": "Yusuf",
+  "ar": "سُوْرَةُ يُوسُفَ",
+  "en": "Joseph",
+  "rev": "Mecca",
+  "verses": 111
+ },
+ {
+  "n": 13,
+  "name": "Ar-Ra'd",
+  "ar": "سُوْرَةُ الرَّعْدِ",
+  "en": "The Thunder",
+  "rev": "Madina",
+  "verses": 43
+ },
+ {
+  "n": 14,
+  "name": "Ibrahim",
+  "ar": "سُوْرَةُ اِبْرَاهِيْمَ",
+  "en": "Abraham",
+  "rev": "Mecca",
+  "verses": 52
+ },
+ {
+  "n": 15,
+  "name": "Al-Hijr",
+  "ar": "سُوْرَةُ الْحِجْرِ",
+  "en": "The Rock",
+  "rev": "Mecca",
+  "verses": 99
+ },
+ {
+  "n": 16,
+  "name": "An-Nahl",
+  "ar": "سُوْرَةُ النَّحْلِ",
+  "en": "The Bee",
+  "rev": "Mecca",
+  "verses": 128
+ },
+ {
+  "n": 17,
+  "name": "Al-Israa",
+  "ar": "سُوْرَةُ الإِسۡرَاءِ",
+  "en": "The Night Journey",
+  "rev": "Mecca",
+  "verses": 111
+ },
+ {
+  "n": 18,
+  "name": "Al-Kahf",
+  "ar": "سُوْرَةُ الْكَهْفِ",
+  "en": "The Cave",
+  "rev": "Mecca",
+  "verses": 110
+ },
+ {
+  "n": 19,
+  "name": "Maryam",
+  "ar": "سُوْرَةُ مَرْيَمَ",
+  "en": "Mary",
+  "rev": "Mecca",
+  "verses": 98
+ },
+ {
+  "n": 20,
+  "name": "Taa-Haa",
+  "ar": "سُوْرَةُ طٰهٰ",
+  "en": "Taa-Haa",
+  "rev": "Mecca",
+  "verses": 135
+ },
+ {
+  "n": 21,
+  "name": "Al-Anbiyaa",
+  "ar": "سُوْرَةُ الْاَنْۣبِيَآءِ",
+  "en": "The Prophets",
+  "rev": "Mecca",
+  "verses": 112
+ },
+ {
+  "n": 22,
+  "name": "Al-Hajj",
+  "ar": "سُوْرَةُ الْحَجِّ",
+  "en": "The Pilgrimage",
+  "rev": "Madina",
+  "verses": 78
+ },
+ {
+  "n": 23,
+  "name": "Al-Muminoon",
+  "ar": "سُوْرَةُ الْمُؤْمِنُوْنَ",
+  "en": "The Believers",
+  "rev": "Mecca",
+  "verses": 118
+ },
+ {
+  "n": 24,
+  "name": "An-Noor",
+  "ar": "سُوْرَةُ النُّوْرِ",
+  "en": "The Light",
+  "rev": "Madina",
+  "verses": 64
+ },
+ {
+  "n": 25,
+  "name": "Al-Furqaan",
+  "ar": "سُوْرَةُ الْفُرْقَانِ",
+  "en": "The Criterion",
+  "rev": "Mecca",
+  "verses": 77
+ },
+ {
+  "n": 26,
+  "name": "Ash-Shu'araa",
+  "ar": "سُوْرَةُ الشُّعَرَآءِ",
+  "en": "The Poets",
+  "rev": "Mecca",
+  "verses": 227
+ },
+ {
+  "n": 27,
+  "name": "An-Naml",
+  "ar": "سُوْرَةُ النَّمْلِ",
+  "en": "The Ant",
+  "rev": "Mecca",
+  "verses": 93
+ },
+ {
+  "n": 28,
+  "name": "Al-Qasas",
+  "ar": "سُوْرَةُ الْقَصَصِ",
+  "en": "The Stories",
+  "rev": "Mecca",
+  "verses": 88
+ },
+ {
+  "n": 29,
+  "name": "Al-Ankaboot",
+  "ar": "سُوْرَةُ الْعَنْكَبُوْتِ",
+  "en": "The Spider",
+  "rev": "Mecca",
+  "verses": 69
+ },
+ {
+  "n": 30,
+  "name": "Ar-Room",
+  "ar": "سُوْرَةُ الرُّوْمِ",
+  "en": "The Romans",
+  "rev": "Mecca",
+  "verses": 60
+ },
+ {
+  "n": 31,
+  "name": "Luqman",
+  "ar": "سُوْرَةُ لُقْمَانَ",
+  "en": "Luqman",
+  "rev": "Mecca",
+  "verses": 34
+ },
+ {
+  "n": 32,
+  "name": "As-Sajda",
+  "ar": "سُوْرَةُ السَّجْدَةِ",
+  "en": "The Prostration",
+  "rev": "Mecca",
+  "verses": 30
+ },
+ {
+  "n": 33,
+  "name": "Al-Ahzaab",
+  "ar": "سُوْرَةُ الْاَحْزَابِ",
+  "en": "The Clans",
+  "rev": "Madina",
+  "verses": 73
+ },
+ {
+  "n": 34,
+  "name": "Saba",
+  "ar": "سُوْرَةُ سَبَاٍ",
+  "en": "Sheba",
+  "rev": "Mecca",
+  "verses": 54
+ },
+ {
+  "n": 35,
+  "name": "Faatir",
+  "ar": "سُوْرَةُ فَاطِرٍ",
+  "en": "The Originator",
+  "rev": "Mecca",
+  "verses": 45
+ },
+ {
+  "n": 36,
+  "name": "Yaseen",
+  "ar": "سُوْرَةُ يٰسٓ",
+  "en": "Yaseen",
+  "rev": "Mecca",
+  "verses": 83
+ },
+ {
+  "n": 37,
+  "name": "As-Saaffaat",
+  "ar": "سُوْرَةُ الصَّافَّاتِ",
+  "en": "Those drawn up in Ranks",
+  "rev": "Mecca",
+  "verses": 182
+ },
+ {
+  "n": 38,
+  "name": "Saad",
+  "ar": "سُوْرَةُ صٓ",
+  "en": "The letter Saad",
+  "rev": "Mecca",
+  "verses": 88
+ },
+ {
+  "n": 39,
+  "name": "Az-Zumar",
+  "ar": "سُوْرَةُ الزُّمَرِ",
+  "en": "The Groups",
+  "rev": "Mecca",
+  "verses": 75
+ },
+ {
+  "n": 40,
+  "name": "Ghafir",
+  "ar": "سُوْرَةُ الْمُؤْمِنِ",
+  "en": "The Forgiver",
+  "rev": "Mecca",
+  "verses": 85
+ },
+ {
+  "n": 41,
+  "name": "Fussilat",
+  "ar": "سُوْرَةُ فُصِّلَتۡ",
+  "en": "Explained in detail",
+  "rev": "Mecca",
+  "verses": 54
+ },
+ {
+  "n": 42,
+  "name": "Ash-Shura",
+  "ar": "سُوْرَةُ الشُّوْرٰي",
+  "en": "Consultation",
+  "rev": "Mecca",
+  "verses": 53
+ },
+ {
+  "n": 43,
+  "name": "Az-Zukhruf",
+  "ar": "سُوْرَةُ الزُّخْرُفِ",
+  "en": "Ornaments of gold",
+  "rev": "Mecca",
+  "verses": 89
+ },
+ {
+  "n": 44,
+  "name": "Ad-Dukhaan",
+  "ar": "سُوْرَةُ الدُّخَانِ",
+  "en": "The Smoke",
+  "rev": "Mecca",
+  "verses": 59
+ },
+ {
+  "n": 45,
+  "name": "Al-Jaathiya",
+  "ar": "سُوْرَةُ الْجَاثِيَةِ",
+  "en": "Crouching",
+  "rev": "Mecca",
+  "verses": 37
+ },
+ {
+  "n": 46,
+  "name": "Al-Ahqaf",
+  "ar": "سُوْرَةُ الْاَحْقَافِ",
+  "en": "The Dunes",
+  "rev": "Mecca",
+  "verses": 35
+ },
+ {
+  "n": 47,
+  "name": "Muhammad",
+  "ar": "سُوْرَةُ مُحَمَّدٍ",
+  "en": "Muhammad",
+  "rev": "Madina",
+  "verses": 38
+ },
+ {
+  "n": 48,
+  "name": "Al-Fath",
+  "ar": "سُوْرَةُ الْفَتْحِ",
+  "en": "The Victory",
+  "rev": "Madina",
+  "verses": 29
+ },
+ {
+  "n": 49,
+  "name": "Al-Hujuraat",
+  "ar": "سُوْرَةُ الْحُجُراتِ",
+  "en": "The Inner Apartments",
+  "rev": "Madina",
+  "verses": 18
+ },
+ {
+  "n": 50,
+  "name": "Qaaf",
+  "ar": "سُوْرَةُ قٓ",
+  "en": "The letter Qaaf",
+  "rev": "Mecca",
+  "verses": 45
+ },
+ {
+  "n": 51,
+  "name": "Adh-Dhaariyat",
+  "ar": "سُوْرَةُ الذَّارِياتِ",
+  "en": "The Winnowing Winds",
+  "rev": "Mecca",
+  "verses": 60
+ },
+ {
+  "n": 52,
+  "name": "At-Tur",
+  "ar": "سُوْرَةُ الطُّوْرِ",
+  "en": "The Mount",
+  "rev": "Mecca",
+  "verses": 49
+ },
+ {
+  "n": 53,
+  "name": "An-Najm",
+  "ar": "سُوْرَةُ النَّجْمِ",
+  "en": "The Star",
+  "rev": "Mecca",
+  "verses": 62
+ },
+ {
+  "n": 54,
+  "name": "Al-Qamar",
+  "ar": "سُوْرَةُ الْقَمَرِ",
+  "en": "The Moon",
+  "rev": "Mecca",
+  "verses": 55
+ },
+ {
+  "n": 55,
+  "name": "Ar-Rahmaan",
+  "ar": "سُوْرَةُ الرَّحْمٰنِ",
+  "en": "The Beneficent",
+  "rev": "Madina",
+  "verses": 78
+ },
+ {
+  "n": 56,
+  "name": "Al-Waaqia",
+  "ar": "سُوْرَةُ الْوَاقِعَةِ",
+  "en": "The Inevitable",
+  "rev": "Mecca",
+  "verses": 96
+ },
+ {
+  "n": 57,
+  "name": "Al-Hadid",
+  "ar": "سُوْرَةُ الْحَدِيْدِ",
+  "en": "The Iron",
+  "rev": "Madina",
+  "verses": 29
+ },
+ {
+  "n": 58,
+  "name": "Al-Mujaadila",
+  "ar": "سُوْرَةُ الْمُجَادَلَةِ",
+  "en": "The Pleading Woman",
+  "rev": "Madina",
+  "verses": 22
+ },
+ {
+  "n": 59,
+  "name": "Al-Hashr",
+  "ar": "سُوْرَةُ الْحَشْرِ",
+  "en": "The Exile",
+  "rev": "Madina",
+  "verses": 24
+ },
+ {
+  "n": 60,
+  "name": "Al-Mumtahana",
+  "ar": "سُوْرَةُ الْمُمْتَحِنَةِ",
+  "en": "She that is to be examined",
+  "rev": "Madina",
+  "verses": 13
+ },
+ {
+  "n": 61,
+  "name": "As-Saff",
+  "ar": "سُوْرَةُ الصَّفِّ",
+  "en": "The Ranks",
+  "rev": "Madina",
+  "verses": 14
+ },
+ {
+  "n": 62,
+  "name": "Al-Jumu'a",
+  "ar": "سُوْرَةُ الْجُمُعَةِ",
+  "en": "Friday",
+  "rev": "Madina",
+  "verses": 11
+ },
+ {
+  "n": 63,
+  "name": "Al-Munaafiqoon",
+  "ar": "سُوْرَةُ الْمُنَافِقُوْنَ",
+  "en": "The Hypocrites",
+  "rev": "Madina",
+  "verses": 11
+ },
+ {
+  "n": 64,
+  "name": "At-Taghaabun",
+  "ar": "سُوْرَةُ التَّغَابُنِ",
+  "en": "Mutual Disillusion",
+  "rev": "Madina",
+  "verses": 18
+ },
+ {
+  "n": 65,
+  "name": "At-Talaaq",
+  "ar": "سُوْرَةُ الطَّلَاقِ",
+  "en": "Divorce",
+  "rev": "Madina",
+  "verses": 12
+ },
+ {
+  "n": 66,
+  "name": "At-Tahrim",
+  "ar": "سُوْرَةُ التَّحْرِيْمِ",
+  "en": "The Prohibition",
+  "rev": "Madina",
+  "verses": 12
+ },
+ {
+  "n": 67,
+  "name": "Al-Mulk",
+  "ar": "سُوْرَةُ الْمُلْكِ",
+  "en": "The Sovereignty",
+  "rev": "Mecca",
+  "verses": 30
+ },
+ {
+  "n": 68,
+  "name": "Al-Qalam",
+  "ar": "سُوْرَةُ الْقَلَمِ",
+  "en": "The Pen",
+  "rev": "Mecca",
+  "verses": 52
+ },
+ {
+  "n": 69,
+  "name": "Al-Haaqqa",
+  "ar": "سُوْرَةُ الْحَآقَّةِ",
+  "en": "The Reality",
+  "rev": "Mecca",
+  "verses": 52
+ },
+ {
+  "n": 70,
+  "name": "Al-Ma'aarij",
+  "ar": "سُوْرَةُ الْمَعَارِجِ",
+  "en": "The Ascending Stairways",
+  "rev": "Mecca",
+  "verses": 44
+ },
+ {
+  "n": 71,
+  "name": "Nooh",
+  "ar": "سُوْرَةُ نُوْحٍ",
+  "en": "Noah",
+  "rev": "Mecca",
+  "verses": 28
+ },
+ {
+  "n": 72,
+  "name": "Al-Jinn",
+  "ar": "سُوْرَةُ الْجِنِّ",
+  "en": "The Jinn",
+  "rev": "Mecca",
+  "verses": 28
+ },
+ {
+  "n": 73,
+  "name": "Al-Muzzammil",
+  "ar": "سُوْرَةُ الْمُزَّمِّلِ",
+  "en": "The Enshrouded One",
+  "rev": "Mecca",
+  "verses": 20
+ },
+ {
+  "n": 74,
+  "name": "Al-Muddaththir",
+  "ar": "سُوْرَةُ الْمُدَّثِّرِ",
+  "en": "The Cloaked One",
+  "rev": "Mecca",
+  "verses": 56
+ },
+ {
+  "n": 75,
+  "name": "Al-Qiyaama",
+  "ar": "سُوْرَةُ الْقِيَامَةِ",
+  "en": "The Resurrection",
+  "rev": "Mecca",
+  "verses": 40
+ },
+ {
+  "n": 76,
+  "name": "Al-Insaan",
+  "ar": "سُوْرَةُ الدَّهْرِ",
+  "en": "Man",
+  "rev": "Madina",
+  "verses": 31
+ },
+ {
+  "n": 77,
+  "name": "Al-Mursalaat",
+  "ar": "سُوْرَةُ الْمُرْسَلَاتِ",
+  "en": "The Emissaries",
+  "rev": "Mecca",
+  "verses": 50
+ },
+ {
+  "n": 78,
+  "name": "An-Naba",
+  "ar": "سُوْرَةُ النَّبَاِ",
+  "en": "The Announcement",
+  "rev": "Mecca",
+  "verses": 40
+ },
+ {
+  "n": 79,
+  "name": "An-Naazi'aat",
+  "ar": "سُوْرَةُ النَّازِعَاتِ",
+  "en": "Those who drag forth",
+  "rev": "Mecca",
+  "verses": 46
+ },
+ {
+  "n": 80,
+  "name": "Abasa",
+  "ar": "سُوْرَةُ عَبَسَ",
+  "en": "He frowned",
+  "rev": "Mecca",
+  "verses": 42
+ },
+ {
+  "n": 81,
+  "name": "At-Takwir",
+  "ar": "سُوْرَةُ التَّكْوِيْرِ",
+  "en": "The Overthrowing",
+  "rev": "Mecca",
+  "verses": 29
+ },
+ {
+  "n": 82,
+  "name": "Al-Infitaar",
+  "ar": "سُوْرَةُ الْاِنْفِطَارِ",
+  "en": "The Cleaving",
+  "rev": "Mecca",
+  "verses": 19
+ },
+ {
+  "n": 83,
+  "name": "Al-Mutaffifin",
+  "ar": "سُوْرَةُ المُطَفِّفِيْنَ",
+  "en": "Defrauding",
+  "rev": "Mecca",
+  "verses": 36
+ },
+ {
+  "n": 84,
+  "name": "Al-Inshiqaaq",
+  "ar": "سُوْرَةُ الاِنْشِقَاقِ",
+  "en": "The Splitting Open",
+  "rev": "Mecca",
+  "verses": 25
+ },
+ {
+  "n": 85,
+  "name": "Al-Burooj",
+  "ar": "سُوْرَةُ الْبُرُوْجِ",
+  "en": "The Constellations",
+  "rev": "Mecca",
+  "verses": 22
+ },
+ {
+  "n": 86,
+  "name": "At-Taariq",
+  "ar": "سُوْرَةُ الطَّارِقِ",
+  "en": "The Morning Star",
+  "rev": "Mecca",
+  "verses": 17
+ },
+ {
+  "n": 87,
+  "name": "Al-A'laa",
+  "ar": "سُوْرَةُ الْاَعْلٰي",
+  "en": "The Most High",
+  "rev": "Mecca",
+  "verses": 19
+ },
+ {
+  "n": 88,
+  "name": "Al-Ghaashiya",
+  "ar": "سُوْرَةُ الْغَاشِيَةِ",
+  "en": "The Overwhelming",
+  "rev": "Mecca",
+  "verses": 26
+ },
+ {
+  "n": 89,
+  "name": "Al-Fajr",
+  "ar": "سُوْرَةُ الْفَجْرِ",
+  "en": "The Dawn",
+  "rev": "Mecca",
+  "verses": 30
+ },
+ {
+  "n": 90,
+  "name": "Al-Balad",
+  "ar": "سُوْرَةُ الْبَلَدِ",
+  "en": "The City",
+  "rev": "Mecca",
+  "verses": 20
+ },
+ {
+  "n": 91,
+  "name": "Ash-Shams",
+  "ar": "سُوْرَةُ الشَّمْسِ",
+  "en": "The Sun",
+  "rev": "Mecca",
+  "verses": 15
+ },
+ {
+  "n": 92,
+  "name": "Al-Lail",
+  "ar": "سُوْرَةُ الَّيْلِ",
+  "en": "The Night",
+  "rev": "Mecca",
+  "verses": 21
+ },
+ {
+  "n": 93,
+  "name": "Ad-Dhuhaa",
+  "ar": "سُوْرَةُ الضُّحٰي",
+  "en": "The Morning Hours",
+  "rev": "Mecca",
+  "verses": 11
+ },
+ {
+  "n": 94,
+  "name": "Ash-Sharh",
+  "ar": "سُوْرَةُ الشَّرْحِ",
+  "en": "The Consolation",
+  "rev": "Mecca",
+  "verses": 8
+ },
+ {
+  "n": 95,
+  "name": "At-Tin",
+  "ar": "سُوْرَةُ التِّيْنِ",
+  "en": "The Fig",
+  "rev": "Mecca",
+  "verses": 8
+ },
+ {
+  "n": 96,
+  "name": "Al-Alaq",
+  "ar": "سُوْرَةُ الْعَلَقِ",
+  "en": "The Clot",
+  "rev": "Mecca",
+  "verses": 19
+ },
+ {
+  "n": 97,
+  "name": "Al-Qadr",
+  "ar": "سُوْرَةُ الْقَدْرِ",
+  "en": "The Power, Fate",
+  "rev": "Mecca",
+  "verses": 5
+ },
+ {
+  "n": 98,
+  "name": "Al-Bayyina",
+  "ar": "سُوْرَةُ الْبَيِّنَةِ",
+  "en": "The Evidence",
+  "rev": "Madina",
+  "verses": 8
+ },
+ {
+  "n": 99,
+  "name": "Az-Zalzala",
+  "ar": "سُوْرَةُ الزِّلْزَالِ",
+  "en": "The Earthquake",
+  "rev": "Madina",
+  "verses": 8
+ },
+ {
+  "n": 100,
+  "name": "Al-Aadiyaat",
+  "ar": "سُوْرَةُ العٰدِيٰتِ",
+  "en": "The Chargers",
+  "rev": "Mecca",
+  "verses": 11
+ },
+ {
+  "n": 101,
+  "name": "Al-Qaari'a",
+  "ar": "سُوْرَةُ الْقَارِعَةِ",
+  "en": "The Calamity",
+  "rev": "Mecca",
+  "verses": 11
+ },
+ {
+  "n": 102,
+  "name": "At-Takaathur",
+  "ar": "سُوْرَةُ التَّكَاثُرِ",
+  "en": "Competition",
+  "rev": "Mecca",
+  "verses": 8
+ },
+ {
+  "n": 103,
+  "name": "Al-Asr",
+  "ar": "سُوْرَةُ الْعَصْرِ",
+  "en": "The Declining Day, Epoch",
+  "rev": "Mecca",
+  "verses": 3
+ },
+ {
+  "n": 104,
+  "name": "Al-Humaza",
+  "ar": "سُوْرَةُ الْهُمَزَةِ",
+  "en": "The Traducer",
+  "rev": "Mecca",
+  "verses": 9
+ },
+ {
+  "n": 105,
+  "name": "Al-Fil",
+  "ar": "سُوْرَةُ الْفِيْلِ",
+  "en": "The Elephant",
+  "rev": "Mecca",
+  "verses": 5
+ },
+ {
+  "n": 106,
+  "name": "Quraish",
+  "ar": "سُوْرَةُ قُرَيْشٍ",
+  "en": "Quraysh",
+  "rev": "Mecca",
+  "verses": 4
+ },
+ {
+  "n": 107,
+  "name": "Al-Maa'un",
+  "ar": "سُوْرَةُ الْمَاعُوْنِ",
+  "en": "Almsgiving",
+  "rev": "Mecca",
+  "verses": 7
+ },
+ {
+  "n": 108,
+  "name": "Al-Kawthar",
+  "ar": "سُوْرَةُ الْكَوْثَرِ",
+  "en": "Abundance",
+  "rev": "Mecca",
+  "verses": 3
+ },
+ {
+  "n": 109,
+  "name": "Al-Kaafiroon",
+  "ar": "سُوْرَةُ الْكَافِرُوْنَ",
+  "en": "The Disbelievers",
+  "rev": "Mecca",
+  "verses": 6
+ },
+ {
+  "n": 110,
+  "name": "An-Nasr",
+  "ar": "سُوْرَةُ النَّصْرِ",
+  "en": "Divine Support",
+  "rev": "Madina",
+  "verses": 3
+ },
+ {
+  "n": 111,
+  "name": "Al-Masad",
+  "ar": "سُوْرَةُ المَسَدِ",
+  "en": "The Palm Fibre",
+  "rev": "Mecca",
+  "verses": 5
+ },
+ {
+  "n": 112,
+  "name": "Al-Ikhlaas",
+  "ar": "سُوْرَةُ الْاِخْلَاصِ",
+  "en": "Sincerity",
+  "rev": "Mecca",
+  "verses": 4
+ },
+ {
+  "n": 113,
+  "name": "Al-Falaq",
+  "ar": "سُوْرَةُ الْفَلَقِ",
+  "en": "The Dawn",
+  "rev": "Mecca",
+  "verses": 5
+ },
+ {
+  "n": 114,
+  "name": "An-Naas",
+  "ar": "سُوْرَةُ النَّاسِ",
+  "en": "Mankind",
+  "rev": "Mecca",
+  "verses": 6
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "spa5k-tafsir",
+  "kind": "tafsir",
+  "title": "Tafsir : Ibn Kathir, Tabari, Qurtubi, Baghawi, Sa'di, Jalalayn, Muyassar... (~120 éditions, ~35 langues)",
+  "repo": "https://github.com/spa5k/tafsir_api",
+  "license_note": "Code MIT (spa5k). Textes repris de quran.com ; les traductions gardent les droits de leurs auteurs.",
+  "last_fetch": "2026-11-30T21:05:38+00:00",
+  "editions": 122
+ },
+ {
+  "id": "openiti",
+  "kind": "turath",
+  "title": "OpenITI : corpus des textes arabes classiques (fiqh, usul, hadith, tafsir, aqida, sira...)",
+  "repo": "https://github.com/OpenITI/RELEASE",
+  "license_note": "OpenITI, CC BY-NC-SA 4.0 (usage non commercial, citer OpenITI). Version figée aussi sur Zenodo (doi:10.5281/zenodo.3082463).",
+  "last_fetch": "2026-11-30T21:12:41+00:00",
+  "editions": 2964
+ },
+ {
+  "id": "fawaz-quran",
+  "kind": "quran",
+  "title": "Coran : texte arabe (Hafs, Warsh...) et ~490 traductions en ~100 langues",
+  "repo": "https://github.com/fawazahmed0/quran-api",
+  "license_note": "Compilation fawazahmed0/quran-api. Chaque traduction garde les droits de son auteur ou éditeur (voir champ source).",
+  "last_fetch": "2026-11-30T20:59:15+00:00",
+  "editions": 492
+ },
+ {
+  "id": "fawaz-hadith",
+  "kind": "hadith",
+  "title": "Hadith : Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah, Malik, Nawawi, Qudsi, Dehlawi",
+  "repo": "https://github.com/fawazahmed0/hadith-api",
+  "license_note": "Compilation fawazahmed0/hadith-api. Les traductions gardent les droits de leurs auteurs.",
+  "last_fetch": "2026-11-30T21:00:11+00:00",
+  "editions": 74
+ }
+]
